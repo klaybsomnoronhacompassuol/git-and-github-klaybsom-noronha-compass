@@ -1,4 +1,4 @@
-# 🚀 Treinamento Git e GitHub - Compass
+# 🚀 Treinamento Git e GitHub
 
 ## 👨‍💻 Sobre mim
 Sou Klaybsom Noronha, QE na Natura, atuando com qualidade de software e automação de testes.  
